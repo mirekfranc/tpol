@@ -1,5 +1,7 @@
 program tpol;
 
+{$MODE OBJFPC}
+
 uses
     hello;
 
