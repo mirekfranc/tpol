@@ -1,0 +1,3 @@
+[submodule "fpgui"]
+	path = fpgui
+	url = https://github.com/graemeg/fpGUI.git
